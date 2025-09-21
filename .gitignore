@@ -1,0 +1,43 @@
+# Compiled object files
+*.o
+*.obj
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+game   # your compiled binary (from `gcc -o game ...`)
+
+# Debug / profiling files
+*.dSYM/
+*.stackdump
+*.prof
+*.gcda
+*.gcno
+*.gcov
+
+# Logs
+*.log
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE junk
+*.swp
+*.swo
+*.idea/
+.vscode/
